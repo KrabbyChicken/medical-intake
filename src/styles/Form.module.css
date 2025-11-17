@@ -1,0 +1,35 @@
+/*outer wrapper of the form, pads and centers*/
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+/*title of the form*/
+.heading {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+/*styling for single-line inputs*/
+.input,
+.textarea {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+/*next button control*/
+.button {
+  padding: 0.75rem 1.5rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+/*error message*/
+.error {
+  color: red;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
